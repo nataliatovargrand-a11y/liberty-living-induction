@@ -843,6 +843,8 @@ function finShadow(){
 function toggleAcc(el){el.classList.toggle('open');}
 
 
+const narActive={};
+window.speechSynthesis&&(window.speechSynthesis.onvoiceschanged=()=>{window.speechSynthesis.getVoices();});
 function toggleNar(key,sub,maybe){
   let btn=maybe;
   if(btn===undefined){btn=sub;}else{key=key+'-'+sub;}
